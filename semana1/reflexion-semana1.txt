@@ -1,0 +1,4 @@
+El uso responsable de la información en internet está directamente relacionado con la ciudadanía digital, ya que implica actuar de forma ética, crítica y consciente al consumir y compartir contenido.
+La participación ciudadana en entornos digitales permite expresar opiniones y acceder a información,pero debe hacerse con responsabilidad para evitar la difusión de noticias falsas. 
+El pensamiento algorítmico ayuda a organizar ideas de manera lógica. 
+Git permite registrar cambios y organizar el trabajo técnico de forma ordenada.
